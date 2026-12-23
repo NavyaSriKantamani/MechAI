@@ -14,7 +14,7 @@ import {
   CheckCircle2,
   AlertCircle
 } from 'lucide-react'
-
+const API_URL = `${import.meta.env.VITE_API_URL}/api`
 const calculatorOptions = [
   {
     name: 'Stress Calculator',
@@ -167,9 +167,9 @@ function Calculator() {
       }
 
       const response = await axios.post(
-        `http://127.0.0.1:8000/api/calculate${currentCalculator.endpoint}`,
-        requestData
-      )
+  `${API_URL}/calculate${currentCalculator.endpoint}`,
+  requestData
+)
 
       setResult(response.data)
     } catch (err) {

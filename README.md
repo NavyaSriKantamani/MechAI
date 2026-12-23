@@ -274,19 +274,4 @@ This approach keeps numerical computation in the application code rather than re
 MechAI is an educational engineering calculation tool. Its results should be independently verified before being used in real-world engineering design or safety-critical applications.
 
 
-## Application Screenshots
 
-### Dashboard
-![MechAI Dashboard](screenshots/dashboard.png)
-
-### Engineering Calculators
-![Engineering Calculators](screenshots/calculators.png)
-
-### Torsion Calculator
-![Torsion Calculation](screenshots/torsion.png)
-
-### AI Engineering Assistant
-![AI Engineering Assistant](screenshots/ai-assistant.png)
-
-### Conversation History
-![Conversation History](screenshots/conversation-history.png)

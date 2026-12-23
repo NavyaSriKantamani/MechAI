@@ -22,7 +22,7 @@ import {
 
 import 'katex/dist/katex.min.css'
 
-const API_URL = 'http://127.0.0.1:8000/api'
+const API_URL = `${import.meta.env.VITE_API_URL}/api`
 
 const suggestions = [
   'Calculate stress for 1000 N force and 100 mm2 area',
